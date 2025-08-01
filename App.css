@@ -1,0 +1,135 @@
+/* navbar , header  */
+qt-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #1a1a2e;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+.qt-logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #a78bfa;
+  letter-spacing: 1px;
+}
+
+.qt-nav a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: #ccc;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.qt-nav a:hover {
+  color: #fff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at center, #0f0f1c, #1a1a2e);
+  color: #fff;
+}
+
+/* home page styles */
+.home-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.qt-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #1a1a2e;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+.qt-logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #a78bfa;
+}
+
+.qt-nav a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: #ccc;
+  transition: 0.3s ease;
+}
+
+.qt-nav a:hover {
+  color: #fff;
+}
+
+.qt-hero {
+  text-align: center;
+  padding: 100px 20px;
+  flex: 1;
+}
+
+.main-title {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #a855f7, #6366f1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.description {
+  font-size: 18px;
+  max-width: 600px;
+  margin: 0 auto 32px;
+  color: #aaa;
+}
+
+.qt-play-btn {
+  padding: 14px 40px;
+  font-size: 18px;
+  background: linear-gradient(to right, #a855f7, #6366f1);
+  color: white;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 0 20px #a855f7;
+  transition: all 0.3s ease;
+}
+
+.qt-play-btn:hover {
+  transform: scale(1.05);
+}
+
+
+
+/* footer */
+
+.qt-footer {
+  text-align: center;
+  padding: 30px 20px;
+  background: #111;
+  font-size: 14px;
+  margin-top: auto;
+}
+
+.footer-links {
+  margin-top: 10px;
+}
+
+.footer-links a {
+  margin: 0 12px;
+  color: #888;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
